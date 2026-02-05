@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Valentine Prank</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #ffc0cb;
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    .box {
+      text-align: center;
+      background: #fff;
+      padding: 35px;
+      border-radius: 25px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    h1 {
+      color: #e91e63;
+    }
+
+    p {
+      color: #555;
+    }
+
+    button {
+      padding: 12px 28px;
+      font-size: 18px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      margin: 10px;
+    }
+
+    #yes {
+      background: #e91e63;
+      color: white;
+    }
+
+    #no {
+      position: absolute;
+      background: #ddd;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box" id="page1">
+    <h1>Hii Alka Ji</h1>
+    <h2>Will you be my Valentine? 💖</h2>
+    <h3>Sorry Babu</h3>
+    <p>Choose wisely… 😌</p>
+    <button id="yes" onclick="goNext()">Yes 💕</button>
+  </div>
+
+  <button id="no">No 😜</button>
+
+  <script>
+    const noBtn = document.getElementById("no");
+
+    noBtn.addEventListener("mouseover", () => {
+      const x = Math.random() * (window.innerWidth - 120);
+      const y = Math.random() * (window.innerHeight - 60);
+      noBtn.style.left = x + "px";
+      noBtn.style.top = y + "px";
+    });
+
+    function goNext() {
+      document.body.innerHTML = `
+        <div class="box">
+          <h1>Yayyy! 💘</h1>
+          <h2>Thankyou so much </h2>
+          <h3>I Love You So Much Beta </h3>
+          <p>You are officially my Valentine 😍</p>
+          <p>❤️❤️❤️</p>
+        </div>
+      `;
+    }
+  </script>
+
+</body>
+</html>
